@@ -1,7 +1,6 @@
 *{
     font-family: Tahoma;
-    padding: 0;
-    margin: 0;
+    box-sizing: border-box;
 }
 
 body{
@@ -11,38 +10,58 @@ body{
     margin: 0px;
 }
 
-header{
-    height: 7.5%;
-    justify-items: center;
-    align-content: center;
+header, footer{
     background-color: maroon;
-    color: white;
     padding: 10px;
+    color: white;
 }
 
 main{
     display: flex;
     width: 100%;
-    height: 80.6%;
+    height: 500px;
 }
 
 .blok-lewy{
     width: 50%;
-    height: 100%;
+    height: 500px;
     background-color: lightsalmon;
+}
+
+button{
+    background-color: maroon;
+    color: white;
+    padding-left: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+button:hover{
+    color: maroon;
+    background-color: white;
+    padding-left: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+td, table {
+    border: 1px solid maroon;
+}
+
+table{
+    width: 85%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+h1, h2, h3{
+    text-align: center;
 }
 
 .blok-prawy{
     width: 50%;
-    height: 100%;
+    height: 500px;
     background-color: darksalmon;
-}
-
-footer{
-    height: 7.5%;
-    padding: 10px;
-    justify-items: center;
-    align-content: center;
-    background-color: maroon;
-    color: white;
 }
